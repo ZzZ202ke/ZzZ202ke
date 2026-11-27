@@ -8,7 +8,7 @@ systems programming.
 
 **Stack**
 
-<img src="https://skillicons.dev/icons?i=py,cpp,windows" height="40" alt="Python, C++, Windows" />
+<img src="https://skillicons.dev/icons?i=py,cpp,windows,linux,vscode,visualstudio" height="40" alt="Python, C++, Windows" />
 
 `Tkinter` · `psutil` · `ctypes` / `winreg`
 
