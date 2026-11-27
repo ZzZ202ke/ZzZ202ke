@@ -1,5 +1,3 @@
-### degrodation
-
 I write small Python utilities, mostly for Windows. Learning C++ and moving into
 systems programming.
 
